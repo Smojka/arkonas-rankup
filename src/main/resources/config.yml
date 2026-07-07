@@ -148,3 +148,13 @@ database:
   username: root
   password: ''
   pool-size: 4
+
+# Advanced menu module (GUI overhaul).
+# When enabled, /rankup, /ranks, /prestige, /prestiges and /rankup top open
+# animated pop-up inventory menus instead of writing to chat, and the menu
+# becomes the confirmation screen (ranks-gui and confirmation-type are ignored).
+# The console, /rankup noconfirm and players not in any ladder keep the exact
+# Rankup3-parity behaviour. Set to false for full parity. Menu appearance is
+# configured in menus.yml.
+menus:
+  enabled: true
