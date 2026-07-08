@@ -19,6 +19,10 @@ animation:
   progress-fill: true
   confirm-pulse: true
   cooldown-countdown: true
+  # open-reveal: wipe the menu in when it opens (off by default). speed = slots
+  # revealed per frame.
+  open-reveal: false
+  open-reveal-speed: 6
 
 theme:
   # gradient endpoints used for menu titles and accents
